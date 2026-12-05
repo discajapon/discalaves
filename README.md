@@ -12,7 +12,7 @@ Discalaves es un equipo de "empleados" de IA que corre en tu propia
 computadora. Les asignas tareas como a compañeros de trabajo; cada empleado
 tiene su propia computadora aislada (un escritorio Linux con navegador y
 terminal) y trabaja por su cuenta. Es una alternativa local y abierta a
-Grok Bot.
+Grokbot.
 
 ## Qué funciona hoy
 
